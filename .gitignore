@@ -41,3 +41,25 @@ htmlcov/
 .dlt/*
 !.dlt/config.toml
 .dlt/secrets.toml
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Environment files
+.env
+.env.*
+
+
+
+# Project-specific
+# Marimo session files (local editor/session data)
+__marimo__/
+__marimo__/session/
+__marimo__/session/*.json
+
+# Local project databases
+taxi_pipeline.duckdb
+
